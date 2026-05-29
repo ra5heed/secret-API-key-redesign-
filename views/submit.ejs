@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+
+<div class="page-wrapper">
+  <div class="submit-wrapper">
+    <div class="submit-card">
+
+      <h2 class="submit-title">Share a Secret</h2>
+      <p class="submit-sub">Don't keep your secrets — share them anonymously!</p>
+
+      <form action="/submit" method="POST">
+        <textarea class="field-textarea" name="secret" placeholder="What's your secret? Type it here…" required></textarea>
+        <button type="submit" class="btn-submit-secret">Submit</button>
+      </form>
+
+      <div class="back-link"><a href="/secrets">← Back to secrets</a></div>
+
+    </div>
+  </div>
+</div>
+
+<%- include('partials/footer') %>

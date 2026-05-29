@@ -1,0 +1,8 @@
+<script>
+  document.querySelectorAll('.field-input, .field-textarea').forEach(el => {
+    el.addEventListener('focus', () => el.parentElement.classList.add('focused'));
+    el.addEventListener('blur',  () => el.parentElement.classList.remove('focused'));
+  });
+</script>
+</body>
+</html>

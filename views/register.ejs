@@ -1,0 +1,59 @@
+<%- include('partials/header') %>
+
+<div class="page-wrapper">
+  <div class="main-card">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+      <div class="brand-logo">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="15" stroke="#111114" stroke-width="1.5"/>
+          <path d="M22 10 C22 10,14 10,10 16 C6 22,14 22,18 18 C22 14,16 8,10 12"
+                stroke="#111114" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="left-body">
+        <h1 class="welcome-heading">JOIN US<br>TODAY !</h1>
+        <p class="welcome-sub">Join us and organize your work quickly and conveniently.</p>
+        <a href="/login" class="btn-learn-more">Sign in instead</a>
+      </div>
+
+      <div class="left-footer">
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+      <div class="signin-card">
+        <h2 class="signin-title">Register</h2>
+
+        <form action="/register" method="POST">
+          <div class="field-group">
+            <label class="field-label" for="r-username">User Name</label>
+            <input id="r-username" class="field-input" type="email" name="username" placeholder="your@email.com" required>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="r-password">Password</label>
+            <input id="r-password" class="field-input" type="password" name="password" placeholder="••••••••••••" required>
+          </div>
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+
+        <div class="divider-row">or</div>
+
+        <a href="/auth/google" class="btn-google" role="button">
+          <span class="g-dot">G</span> Sign up with Google
+        </a>
+
+        <div class="card-switch">Already have an account? <a href="/login">Sign in</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<%- include('partials/footer') %>
